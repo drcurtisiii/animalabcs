@@ -1,0 +1,38 @@
+ABC Dinosaur Images List
+=======================
+
+Instructions:
+1. For each dinosaur below, find a clear, child-friendly PNG image (ideally with a transparent background).
+2. Save each image in the 'images' folder of this project.
+3. Name each image exactly as shown (case-sensitive, all lowercase, no spaces).
+
+Example: For "Allosaurus", save as images/allosaurus.png
+
+A - allosaurus.png
+B - brachiosaurus.png
+C - carnotaurus.png
+D - dilophosaurus.png
+E - edmontosaurus.png
+F - fukuiraptor.png
+G - gallimimus.png
+H - hadrosaurus.png
+I - iguanodon.png
+J - juravenator.png
+K - kentrosaurus.png
+L - leaellynasaura.png
+M - megalosaurus.png
+N - nodosaurus.png
+O - oviraptor.png
+P - pachycephalosaurus.png
+Q - quaesitosaurus.png
+R - raptor.png
+S - stegosaurus.png
+T - triceratops.png
+U - utahraptor.png
+V - velociraptor.png
+W - wannanosaurus.png
+X - xenotarsosaurus.png
+Y - yutyrannus.png
+Z - zuniceratops.png
+
+Tip: Use free image sites like Pixabay, Unsplash, or Wikimedia Commons. Make sure images are safe for kids and free to use.

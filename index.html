@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Learning Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ABC Learning Game</h1>
+        <div id="category-select-area">
+            <label for="category-select"><strong>Choose Category:</strong></label>
+            <select id="category-select">
+                <option value="animals">Animals</option>
+                <option value="fish">Fish</option>
+                <option value="dinosaurs">Dinosaurs</option>
+            </select>
+        </div>
+        <div id="game-area">
+            <!-- Alphabet buttons will be generated here -->
+        </div>
+        <div id="animal-popup" class="hidden">
+            <img id="animal-img" src="" alt="Animal" />
+            <div id="animal-name"></div>
+        </div>
+        <div id="instructions">
+            <h2>How to Play</h2>
+            <p>Click on a letter to hear its sound, see an animal picture, and learn the animal name! Try to find all the letters of the alphabet.</p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

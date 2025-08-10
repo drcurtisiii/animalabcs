@@ -1,0 +1,38 @@
+ABC Animal Images List
+=====================
+
+Instructions:
+1. For each animal below, find a clear, child-friendly PNG image (ideally with a transparent background).
+2. Save each image in the 'images' folder of this project.
+3. Name each image exactly as shown (case-sensitive, all lowercase, no spaces).
+
+Example: For "Bear", save as images/bear.png
+
+A - alligator.png
+B - bear.png
+C - cat.png
+D - dog.png
+E - elephant.png
+F - fox.png
+G - giraffe.png
+H - horse.png
+I - iguana.png
+J - jaguar.png
+K - kangaroo.png
+L - lion.png
+M - monkey.png
+N - newt.png
+O - owl.png
+P - penguin.png
+Q - quail.png
+R - rabbit.png
+S - snake.png
+T - tiger.png
+U - umbrellabird.png
+V - vulture.png
+W - wolf.png
+X - xerus.png
+Y - yak.png
+Z - zebra.png
+
+Tip: Use free image sites like Pixabay, Unsplash, or Wikimedia Commons. Make sure images are safe for kids and free to use.

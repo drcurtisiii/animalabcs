@@ -1,0 +1,38 @@
+ABC Fish Images List
+===================
+
+Instructions:
+1. For each fish below, find a clear, child-friendly PNG image (ideally with a transparent background).
+2. Save each image in the 'images' folder of this project.
+3. Name each image exactly as shown (case-sensitive, all lowercase, no spaces).
+
+Example: For "Angelfish", save as images/angelfish.png
+
+A - angelfish.png
+B - betta.png
+C - clownfish.png
+D - discus.png
+E - eel.png
+F - flounder.png
+G - goby.png
+H - herring.png
+I - icefish.png
+J - jackfish.png
+K - koi.png
+L - lamprey.png
+M - mackerel.png
+N - needlefish.png
+O - oscar.png
+P - pufferfish.png
+Q - queenangelfish.png
+R - rainbowfish.png
+S - salmon.png
+T - trout.png
+U - unicornfish.png
+V - viperfish.png
+W - wrasse.png
+X - xraytetra.png
+Y - yellowtang.png
+Z - zebrafish.png
+
+Tip: Use free image sites like Pixabay, Unsplash, or Wikimedia Commons. Make sure images are safe for kids and free to use.

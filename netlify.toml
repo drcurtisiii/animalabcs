@@ -1,0 +1,10 @@
+# Netlify configuration for ABC Learning Game
+[build]
+  publish = "."
+  command = ""
+
+# Redirects (optional, for SPA)
+[[redirects]]
+  from = "/"
+  to = "/index.html"
+  status = 200
